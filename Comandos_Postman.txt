@@ -1,0 +1,58 @@
+------------POST-----------
+http://127.0.0.1:5000/Musica
+---------------------------
+Body - raw - JSON
+
+{
+  "id":
+  "nome": "Mudando de assunto",
+  "artista": "Henrique & Juliano",
+  "album": "Ao Vivo em Brasília",
+  "lancamento": 2014
+}
+
+{
+  "nome": "Congratulations",
+  "artista": "Mac Miller",
+  "album": "The Divine Feminine",
+  "lancamento": 2016
+}
+
+{
+  "nome": "RATHER LIE",
+  "artista": "Playboi Carti e The Weeknd",
+  "album": "MUSIC",
+  "lancamento": 2025
+}
+
+------------GET-----------
+http://127.0.0.1:5000/Musica
+http://127.0.0.1:5000/Musica/1
+---------------------------
+
+------------UPDATE-----------
+http://127.0.0.1:5000/Musica/1
+-----------------------------
+{
+  "id":
+  "nome": "Mudando de assunto",
+  "artista": "Henrique & Juliano",
+  "album": "Ao Vivo em Brasília",
+  "lancamento": 2014
+}
+
+{
+  "nome": "Congratulations",
+  "artista": "Mac Miller",
+  "album": "The Divine Feminine",
+  "lancamento": 2016 
+}
+{
+  "nome": "RATHER LIE",
+  "artista": "Playboi Carti e The Weeknd",
+  "album": "MUSIC",
+  "lancamento": 2025
+}
+------------DELETE-----------
+http://127.0.0.1:5000/Musica/1
+-----------------------------
